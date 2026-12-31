@@ -24,6 +24,9 @@ iOSアプリのサポートページ・プライバシーポリシー・利用�
 - チンチロ：https://bon096.github.io/app-support/chinchiro/（privacy.html）
 - ルーレット：https://bon096.github.io/app-support/roulette/（privacy.html）
 - スイスドロー：https://bon096.github.io/app-support/swissdraw/（privacy.html）
+- サブスク見える化ノート：https://bon096.github.io/app-support/subscription-note/
+  - プライバシーポリシー：https://bon096.github.io/app-support/subscription-note/privacy.html
+  - 利用規約：https://bon096.github.io/app-support/subscription-note/terms.html
 
 ## 移行メモ
 
